@@ -1,0 +1,1 @@
+the hitbox of your snake is always the top left corner of it, so, the top left part always has to hit the berries or the wall to grow or die respectively.
