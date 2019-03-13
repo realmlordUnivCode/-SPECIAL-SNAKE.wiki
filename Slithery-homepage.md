@@ -1,0 +1,1 @@
+Welcome to the Special Snake, the reason i say special is because your a truck whos picking up food to deliver to the supermarket but everytime you get close to delivering it you crash and all the food burns.... wait what?
